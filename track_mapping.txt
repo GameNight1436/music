@@ -1,0 +1,8 @@
+Undertale Track Mapping for ComputerCraft
+========================================
+
+music0.dfpwm = 001 Once Upon a Time
+music1.dfpwm = 002 Start Menu
+music2.dfpwm = 003 Your Best Friend
+music3.dfpwm = 004 Fallen Down
+music4.dfpwm = 005 Ruins
